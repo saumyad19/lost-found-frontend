@@ -18,7 +18,7 @@ function Register() {
       alert("Registered Successfully");
       window.location.href = "/";
     } catch (err) {
-      alert("Register Failed");
+      alert("Registration Failed");
     }
   };
 
@@ -27,25 +27,30 @@ function Register() {
       <h2>Register Page</h2>
 
       <input
+        type="text"
         placeholder="Name"
-        onChange={(e) => setForm({ ...form, name: e.target.value })}
+        onChange={(e) =>
+          setForm({ ...form, name: e.target.value })
+        }
       />
-
-      <br />
+      <br /><br />
 
       <input
+        type="email"
         placeholder="Email"
-        onChange={(e) => setForm({ ...form, email: e.target.value })}
+        onChange={(e) =>
+          setForm({ ...form, email: e.target.value })
+        }
       />
-
-      <br />
+      <br /><br />
 
       <input
-        placeholder="Password"
         type="password"
-        onChange={(e) => setForm({ ...form, password: e.target.value })}
+        placeholder="Password"
+        onChange={(e) =>
+          setForm({ ...form, password: e.target.value })
+        }
       />
-
       <br /><br />
 
       <button onClick={handleRegister}>Register</button>

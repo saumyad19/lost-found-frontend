@@ -17,7 +17,6 @@ function Login() {
       alert("Login Success");
 
       localStorage.setItem("token", res.data.token);
-
       window.location.href = "/dashboard";
     } catch (err) {
       alert("Login Failed");
@@ -29,24 +28,27 @@ function Login() {
       <h2>Login Page</h2>
 
       <input
+        type="email"
         placeholder="Email"
-        onChange={(e) => setForm({ ...form, email: e.target.value })}
+        onChange={(e) =>
+          setForm({ ...form, email: e.target.value })
+        }
       />
-
-      <br />
+      <br /><br />
 
       <input
-        placeholder="Password"
         type="password"
-        onChange={(e) => setForm({ ...form, password: e.target.value })}
+        placeholder="Password"
+        onChange={(e) =>
+          setForm({ ...form, password: e.target.value })
+        }
       />
-
       <br /><br />
 
       <button onClick={handleLogin}>Login</button>
 
       <p>
-        Don't have account? <a href="/register">Register</a>
+        New user? <a href="/register">Register</a>
       </p>
     </div>
   );
